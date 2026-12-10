@@ -2,7 +2,7 @@
 
 ### Hi, I'm Rohan
 
-I write research software at Cophe Lab, CMC Vellore, and spend a worrying amount of time on which side is left.
+I write research software at Cophe Lab, CMC Vellore.
 
 - Building: [MRLatte](https://github.com/cogneuro-rgb/MRLatte), [LQTpy](https://github.com/rohan3412/LQTpy), [svmLSMpy](https://github.com/rohan3412/svmLSMpy)
 - Contributing to: [nilearn](https://github.com/nilearn/nilearn), [brainsprite](https://github.com/brainsprite/brainsprite), [NiiVue](https://github.com/niivue/mono)
