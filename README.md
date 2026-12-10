@@ -22,6 +22,4 @@ I write research software at Cophe Lab, CMC Vellore.
 <sub>Usually around 3 pm, mostly on Wednesdays.</sub>
 <!--lately:end-->
 
-<!-- isocalendar: uncomment once the METRICS_TOKEN secret is set and the workflow has run
 <img src="profile/metrics/isocalendar.svg" alt="Contributions over the last six months as an isometric calendar">
--->
