@@ -33,7 +33,7 @@ jobs:
           output_action: none
           base: ""
           plugin_isocalendar: yes
-          plugin_isocalendar_duration: half-year
+          plugin_isocalendar_duration: full-year
 
       - name: Collect the isocalendar
         continue-on-error: true

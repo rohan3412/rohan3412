@@ -22,4 +22,4 @@ I write research software at Cophe Lab, CMC Vellore.
 <sub>Usually around 3 pm, mostly on Wednesdays.</sub>
 <!--lately:end-->
 
-<img src="profile/metrics/isocalendar.svg" alt="Contributions over the last six months as an isometric calendar">
+<img src="profile/metrics/isocalendar.svg" alt="Contributions over the last year as an isometric calendar">
