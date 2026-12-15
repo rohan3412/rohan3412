@@ -13,11 +13,11 @@ I write research software at Cophe Lab, CMC Vellore.
 **Lately**
 
 <!--lately:start-->
+- opened [Make the viewer accessible from its canvas](https://github.com/brainsprite/brainsprite/pull/170) in brainsprite
+- opened [The viewer can't be accessed from the rest of the page when it's made by generated code](https://github.com/brainsprite/brainsprite/issues/169) in brainsprite
 - merged [example and test for two synced viewers](https://github.com/brainsprite/brainsprite/pull/163) in brainsprite
 - merged [Implement automatic color range for matrix display](https://github.com/nilearn/nilearn/pull/6804) in nilearn
 - commented on [view_img coordinates one voxel off](https://github.com/nilearn/nilearn/pull/6806) in nilearn
-- opened [Refactor resample_img to reduce complexity](https://github.com/nilearn/nilearn/pull/6812) in nilearn
-- opened [Clear the old qform when setVolumeAffine moves a volume](https://github.com/niivue/mono/pull/967) in niivue/mono
 
 <sub>Usually around 8 am, mostly on Wednesdays.</sub>
 <!--lately:end-->
