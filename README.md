@@ -13,11 +13,11 @@ I write research software at Cophe Lab, CMC Vellore.
 **Lately**
 
 <!--lately:start-->
+- opened [Match viewer height_ to the rendered canvas](https://github.com/brainsprite/brainsprite/pull/171) in brainsprite
+- commented on [The viewer can't be accessed from the rest of the page when it's made by generated code](https://github.com/brainsprite/brainsprite/issues/169) in brainsprite
 - opened [Make the viewer accessible from its canvas](https://github.com/brainsprite/brainsprite/pull/170) in brainsprite
-- opened [The viewer can't be accessed from the rest of the page when it's made by generated code](https://github.com/brainsprite/brainsprite/issues/169) in brainsprite
 - merged [example and test for two synced viewers](https://github.com/brainsprite/brainsprite/pull/163) in brainsprite
 - merged [Implement automatic color range for matrix display](https://github.com/nilearn/nilearn/pull/6804) in nilearn
-- commented on [view_img coordinates one voxel off](https://github.com/nilearn/nilearn/pull/6806) in nilearn
 
 <sub>Usually around 8 am, mostly on Wednesdays.</sub>
 <!--lately:end-->
