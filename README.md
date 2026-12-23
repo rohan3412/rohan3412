@@ -1,6 +1,8 @@
-<img align="right" width="200" src="profile/bonsai/bonsai.gif" alt="A pixel-art bonsai grown from my GitHub history">
+<p align="center">
+  <img src="profile/bonsai/bonsai.gif" width="420" alt="A pixel-art bonsai grown from my GitHub history" title="A pixel-art bonsai grown from my GitHub history">
+</p>
 
-### Hi, I'm Rohan
+## Hi, I'm Rohan
 
 I write research software at Cophe Lab, CMC Vellore.
 
