@@ -15,11 +15,11 @@ I write research software at Cophe Lab, CMC Vellore.
 **Lately**
 
 <!--lately:start-->
+- merged [Read Rotation and Orientation as MetaImage TransformMatrix](https://github.com/niivue/mono/pull/1024) in niivue/mono
+- merged [Clear the old qform when setVolumeAffine moves a volume](https://github.com/niivue/mono/pull/967) in niivue/mono
 - merged [Stop dragging when the mouse button is released outside the canvas](https://github.com/brainsprite/brainsprite/pull/173) in brainsprite
 - merged [Match viewer height_ to the rendered canvas](https://github.com/brainsprite/brainsprite/pull/171) in brainsprite
 - opened [Let the Python viewer set the crosshair colour](https://github.com/brainsprite/brainsprite/issues/174) in brainsprite
-- merged [Artifact on/off compare, and a README](https://github.com/srini-22-dev/EEG-Explorer/pull/4) in srini-22-dev/EEG-Explorer
-- merged [pagesci](https://github.com/srini-22-dev/EEG-Explorer/pull/3) in srini-22-dev/EEG-Explorer
 
 <sub>Usually around 11 am, mostly on Wednesdays.</sub>
 <!--lately:end-->
