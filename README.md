@@ -15,8 +15,8 @@ I write research software at Cophe Lab, CMC Vellore.
 **Lately**
 
 <!--lately:start-->
+- commented on [Change the slice with the mouse wheel](https://github.com/brainsprite/brainsprite/issues/176) in brainsprite
 - opened [Change the slice with the mouse wheel](https://github.com/brainsprite/brainsprite/pull/177) in brainsprite
-- opened [Change the slice with the mouse wheel](https://github.com/brainsprite/brainsprite/issues/176) in brainsprite
 - commented on [GLM inference under non-spherical errors](https://github.com/nilearn/nilearn/issues/6610) in nilearn
 - commented on [NiftiMapsMasker no longer special-cases RegionExtractor](https://github.com/nilearn/nilearn/pull/6841) in nilearn
 - merged [Read Rotation and Orientation as MetaImage TransformMatrix](https://github.com/niivue/mono/pull/1024) in niivue/mono
