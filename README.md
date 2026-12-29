@@ -15,11 +15,11 @@ I write research software at Cophe Lab, CMC Vellore.
 **Lately**
 
 <!--lately:start-->
+- opened [Change the slice with the mouse wheel](https://github.com/brainsprite/brainsprite/pull/177) in brainsprite
+- opened [Change the slice with the mouse wheel](https://github.com/brainsprite/brainsprite/issues/176) in brainsprite
+- commented on [GLM inference under non-spherical errors](https://github.com/nilearn/nilearn/issues/6610) in nilearn
+- commented on [NiftiMapsMasker no longer special-cases RegionExtractor](https://github.com/nilearn/nilearn/pull/6841) in nilearn
 - merged [Read Rotation and Orientation as MetaImage TransformMatrix](https://github.com/niivue/mono/pull/1024) in niivue/mono
-- merged [Clear the old qform when setVolumeAffine moves a volume](https://github.com/niivue/mono/pull/967) in niivue/mono
-- merged [Stop dragging when the mouse button is released outside the canvas](https://github.com/brainsprite/brainsprite/pull/173) in brainsprite
-- merged [Match viewer height_ to the rendered canvas](https://github.com/brainsprite/brainsprite/pull/171) in brainsprite
-- opened [Let the Python viewer set the crosshair colour](https://github.com/brainsprite/brainsprite/issues/174) in brainsprite
 
 <sub>Usually around 11 am, mostly on Wednesdays.</sub>
 <!--lately:end-->
