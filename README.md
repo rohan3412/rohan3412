@@ -15,11 +15,11 @@ I write research software at Cophe Lab, CMC Vellore.
 **Lately**
 
 <!--lately:start-->
+- opened [would a setting to keep the wheel zooming the 3D view with a clip plane be a good idea?](https://github.com/niivue/mono/issues/1104) in niivue/mono
+- commented on [NiftiMapsMasker no longer special-cases RegionExtractor](https://github.com/nilearn/nilearn/pull/6841) in nilearn
 - commented on [Change the slice with the mouse wheel](https://github.com/brainsprite/brainsprite/issues/176) in brainsprite
 - opened [Change the slice with the mouse wheel](https://github.com/brainsprite/brainsprite/pull/177) in brainsprite
 - commented on [GLM inference under non-spherical errors](https://github.com/nilearn/nilearn/issues/6610) in nilearn
-- commented on [NiftiMapsMasker no longer special-cases RegionExtractor](https://github.com/nilearn/nilearn/pull/6841) in nilearn
-- merged [Read Rotation and Orientation as MetaImage TransformMatrix](https://github.com/niivue/mono/pull/1024) in niivue/mono
 
 <sub>Usually around 11 am, mostly on Wednesdays.</sub>
 <!--lately:end-->
